@@ -1,16 +1,22 @@
 ---
-title: Cool Blue Archive related stuff (that I know of)
+title: DEPRECATED — Cool Blue Archive related stuff (that I know of)
+---
+
+**This list is deprecated and will no longer be maintained.** You'll have to go find another list, unfortunately. Not like this list was ever much.
+
+I just haven't cared about Blue Archive since probably the Japanese 5.5 Anniversary and the whole new gacha debacle.
+
 ---
 
 A list of Blue Archive related stuff I (as in UnderSet) found online.
 
-_Note:_ Not an exhaustive list, likely missing _lots_ of stuff. Very biased. Feel free to submit feedback in [Issues](https://github.com/UnderSet/underset.github.io/issues) or [Discussions](https://github.com/UnderSet/underset.github.io/discussions).
+_Note:_ Not an exhaustive list, likely missing _lots_ of stuff. Very biased. ~~Feel free to submit feedback in Issues or Discussions.~~
 
 - **Story scenario tools _(see below for MomoTalk)_**
   - [oryxel1](https://github.com/oryxel1)/[**Base**](https://github.com/oryxel1/Base) ![GitHub top language](https://img.shields.io/github/languages/top/oryxel1/Base?style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/oryxel1/Base?style=flat-square)
     <br>_A replicated engine for Blue Archive visual novel system!_
 - **MomoTalk chat generators**
-  - [UnderSet](https://github.com/UnderSet)/[**MomoHTMLEditor**](https://github.com/UnderSet/MomoHTMLEditor) ![GitHub top language](https://img.shields.io/github/languages/top/UnderSet/MomoHTMLEditor?style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/UnderSet/MomoHTMLEditor?style=flat-square)
+  - **_Archived_** — ~~[UnderSet](https://github.com/UnderSet)/[**MomoHTMLEditor**](https://github.com/UnderSet/MomoHTMLEditor)~~ ![GitHub top language](https://img.shields.io/github/languages/top/UnderSet/MomoHTMLEditor?style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/UnderSet/MomoHTMLEditor?style=flat-square)
     <br>_.NET based editor to create HTML MomoTalk content._
     - Based off of/using [this AO3 workskin](https://archiveofourown.org/works/64821349); taking different approaches from other generators in a few ways
   - [u1805](https://github.com/U1805)/[**momotalk**](https://github.com/U1805/momotalk) ![GitHub top language](https://img.shields.io/github/languages/top/U1805/momotalk?style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/U1805/momotalk?style=flat-square)
