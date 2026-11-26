@@ -41,4 +41,6 @@ Looking for me somewhere else?
   - *Do not* email me at any other address. I *will* unfortunately bin your emails if you do. (Sorry.)
 - *uhhhh there's probably more I probably forgor*
 
-Code (all of `_layouts` folder, `_config.yml`) is licensed under the [MIT License](/LICENSE). All other content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+Code (all of `_layouts` folder, `_config.yml`) is licensed under the [MIT License](/LICENSE). All other content covered under [the "main" repo](https://github.com/UnderSet/underset.github.io) is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+
+~~I'll document the licensing stuff better eventually, I promise.~~
