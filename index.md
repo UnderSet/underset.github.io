@@ -15,7 +15,7 @@ The projects I'm more proud about:
 - [**`gmcaptions`**](https://github.com/UnderSet/gmcaptions): CC/subtitle rendering in Garry's Mod with Lua
   - I had to write a (bad) text parser for this. It was not fun. (Granted, I barely knew what I was doing.)
 - [**`beatrun-legacy`**](https://github.com/UnderSet/beatrun-legacy): Pre-fullbody version of datae's Beatrun gamemode with extracted source code
-  - Heavily inspired by [JonnyBro/beatrun](https://github.com/JonnyBro/beatrun)
+  - Heavily inspired by [JonnyBro](https://github.com/JonnyBro)/[`beatrun`](https://github.com/JonnyBro/beatrun)
 - [**`mw2022hud`**](https://github.com/UnderSet/mw2022hud): A (honestly pretty good now) attempt to recreate _Call of Duty: Modern Warfare II_ (2022)'s HUD in Garry's Mod
   - _Featuring the first time UnderSet managed to make a multi-file HUD! (I hate `include`+`AddCSLuaFile` deep in my soul after this-)_
 
